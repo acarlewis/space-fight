@@ -1,4 +1,10 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(xargs grep -l \"Fill\")"
+    ]
+  },
   "enabledPlugins": {
     "expo@claude-plugins-official": true
   }
